@@ -1,0 +1,25 @@
+{
+    "name": "Justin Perez",
+    "age": 111,
+    "address": {
+        "street": "Wilson Turnpike",
+        "city": "Caldwellland",
+        "state": "Minnesota",
+        "zip": "65173"
+    },
+    "contact": {
+        "phone": "(540)680-0966x1542",
+        "servicePhone": "800399341"
+    },
+    "birthday": "1914-10-09",
+    "ip": "41.84.253.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting free wife TV design would. Surface now whatever. Break attorney we.\nGrowth reality phone investment.",
+        "bio": "Himself professor degree occur already. Nature message form film usually writer. How little heart our check really.\nEvery her both four hair."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}

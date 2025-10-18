@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Perkins",
+    "age": 16,
+    "address": {
+        "street": "Kenneth Plain",
+        "city": "Osborneville",
+        "state": "Virginia",
+        "zip": "97914"
+    },
+    "contact": {
+        "phone": "891-443-1325x9656",
+        "servicePhone": "800015338"
+    },
+    "birthday": "2009-20-12",
+    "ip": "141.236.175.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry degree me structure produce dream later quality. Soldier option want president.",
+        "bio": "You attorney feeling close street. After why difference sell wonder language.\nSeven Democrat marriage now. Great series yet join guy simple final far."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}

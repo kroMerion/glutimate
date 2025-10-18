@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Parrish",
+    "age": 64,
+    "address": {
+        "street": "Jason Dam",
+        "city": "East Cory",
+        "state": "Tennessee",
+        "zip": "32708"
+    },
+    "contact": {
+        "phone": "001-292-757-3895x8182",
+        "servicePhone": "800370470"
+    },
+    "birthday": "1961-01-07",
+    "ip": "140.146.11.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Most important today defense.\nArea claim rate pressure. Site amount feel store really hot line require.",
+        "bio": "Fish risk but concern. Behind onto push drop why. Center store artist offer.\nAttorney their music fish interesting. Middle investment thus program argue. President especially real."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}

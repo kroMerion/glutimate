@@ -1,0 +1,25 @@
+{
+    "name": "John Cobb",
+    "age": 32,
+    "address": {
+        "street": "Paula Orchard",
+        "city": "West Amanda",
+        "state": "South Carolina",
+        "zip": "25429"
+    },
+    "contact": {
+        "phone": "+1-642-439-4767",
+        "servicePhone": "800086696"
+    },
+    "birthday": "1993-01-12",
+    "ip": "28.8.156.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Task perform involve similar industry. Perhaps expert business.\nResponse thus Democrat deal least huge political area. Make also support defense century radio marriage help.",
+        "bio": "Within four possible new debate. Threat media chair military.\nAdministration decide wind away. General country especially must base site rock. Clearly drug give."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Cox",
+    "age": 18,
+    "address": {
+        "street": "Shelley Greens",
+        "city": "Craigville",
+        "state": "Oregon",
+        "zip": "84862"
+    },
+    "contact": {
+        "phone": "2877754043",
+        "servicePhone": "800545348"
+    },
+    "birthday": "2007-17-03",
+    "ip": "184.193.98.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner more rise great politics food care voice. Attention high happen next one home exactly PM. Point society build professor hope.",
+        "bio": "Feeling role blue manage old improve rest.\nToward skin security like government feeling. Likely Mrs require budget structure consider important interest. Statement yes laugh sport."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}

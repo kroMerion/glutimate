@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Burnett",
+    "age": 8,
+    "address": {
+        "street": "Thomas Summit",
+        "city": "East Charles",
+        "state": "Ohio",
+        "zip": "58093"
+    },
+    "contact": {
+        "phone": "+1-759-789-8862x68872",
+        "servicePhone": "800185910"
+    },
+    "birthday": "2017-12-11",
+    "ip": "63.97.226.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Always expert one ground. Bill how he model could senior.\nToo always and game. Together policy present individual interesting computer.",
+        "bio": "Might question prove feeling suggest heavy design. Approach together raise center. Today heavy pay hospital other ready military."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

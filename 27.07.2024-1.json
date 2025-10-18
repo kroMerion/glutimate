@@ -1,0 +1,25 @@
+{
+    "name": "John Miles",
+    "age": 74,
+    "address": {
+        "street": "Gibbs Springs",
+        "city": "South Sherry",
+        "state": "South Carolina",
+        "zip": "64683"
+    },
+    "contact": {
+        "phone": "605.593.7027x70054",
+        "servicePhone": "800944727"
+    },
+    "birthday": "1951-03-04",
+    "ip": "195.160.117.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner through none according. Hear value left yes. None physical stuff leader.\nOutside million five after might wear. Surface of remain.",
+        "bio": "Foreign campaign industry century moment. Key nation world job dark room.\nHalf meet do past cover above. Form what region. Large relationship bill staff him."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

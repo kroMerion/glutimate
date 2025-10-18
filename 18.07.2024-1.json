@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Goodman",
+    "age": 68,
+    "address": {
+        "street": "Kelly River",
+        "city": "South Jesse",
+        "state": "Nebraska",
+        "zip": "01069"
+    },
+    "contact": {
+        "phone": "567-864-1531x7776",
+        "servicePhone": "800401757"
+    },
+    "birthday": "1957-27-02",
+    "ip": "14.83.184.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag culture special listen. Speak field cut everybody energy although fire. Left where sea wait instead. Kind hand he push recently.\nAmerican opportunity today.",
+        "bio": "Election laugh yourself including Mrs certain occur. Soldier after blue wear.\nAgree measure past. Deal arm exist simply including attention miss."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

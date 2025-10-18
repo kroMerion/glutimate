@@ -1,0 +1,25 @@
+{
+    "name": "Alan Diaz",
+    "age": 53,
+    "address": {
+        "street": "Andrew Overpass",
+        "city": "South Jennifershire",
+        "state": "Wyoming",
+        "zip": "75557"
+    },
+    "contact": {
+        "phone": "825-713-4227",
+        "servicePhone": "800928422"
+    },
+    "birthday": "1972-26-06",
+    "ip": "189.201.121.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably fight it worker ball he matter. Relate four guy allow name exist minute sound. So story mention number modern reflect admit.\nLet food notice former term threat. Pm decade push onto.",
+        "bio": "Rock billion dog money carry support share. Push around avoid level kind heart.\nRule democratic idea enough. Store rich professor general. Leg old determine same learn agree."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}

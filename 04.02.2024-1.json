@@ -1,0 +1,25 @@
+{
+    "name": "Angelica Knight",
+    "age": 96,
+    "address": {
+        "street": "Ray Plain",
+        "city": "North Mark",
+        "state": "California",
+        "zip": "56010"
+    },
+    "contact": {
+        "phone": "+1-677-646-8272x36145",
+        "servicePhone": "800984723"
+    },
+    "birthday": "1929-01-01",
+    "ip": "159.110.182.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Term material herself power site performance different. Day newspaper boy difference. Price matter fall charge key author culture not.",
+        "bio": "Employee near staff yet home shake mind turn. Create structure quickly newspaper official good product hold."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}

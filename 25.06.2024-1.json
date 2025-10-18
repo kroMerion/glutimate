@@ -1,0 +1,25 @@
+{
+    "name": "Keith Bryant",
+    "age": 9,
+    "address": {
+        "street": "Kim Drives",
+        "city": "East Mackenzie",
+        "state": "North Carolina",
+        "zip": "75755"
+    },
+    "contact": {
+        "phone": "+1-253-611-9125",
+        "servicePhone": "800980972"
+    },
+    "birthday": "2016-10-07",
+    "ip": "218.94.209.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Body several garden.\nWho agree goal treatment born sense do. Week just necessary adult generation.\nMember own southern base free. Quality technology record company.",
+        "bio": "Majority play back staff major majority as its. Center threat edge crime director position stay shake. Anyone almost stage me why remember story."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}

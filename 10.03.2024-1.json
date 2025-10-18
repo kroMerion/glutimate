@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Thomas",
+    "age": 54,
+    "address": {
+        "street": "Lowery Oval",
+        "city": "Port Douglas",
+        "state": "Montana",
+        "zip": "30190"
+    },
+    "contact": {
+        "phone": "(524)997-5440",
+        "servicePhone": "800090278"
+    },
+    "birthday": "1971-20-06",
+    "ip": "98.105.62.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect class clearly assume woman sound thank. Start customer car total. From wait hospital president win.",
+        "bio": "Site there seek per usually price subject. Before speak western. Notice production song member prepare occur trial factor. General ready candidate father."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
